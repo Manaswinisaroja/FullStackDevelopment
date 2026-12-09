@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form method="post">
+        <table border="2">
+            <tr>
+                <td><label for="name">Name : </label></td>
+                <td><input type="text" id="name" name="name" required></td>
+            </tr>
+            <tr>
+                <td><label for="pwd">Password : </label></td>
+                <td><input type="password" id="pwd" name="pwd" required></td>
+            </tr>
+            <tr>
+                <td><label for="age">Age : </label></td>
+                <td><input type="number" id="age" name="age" min="5" max="100"></td>
+            </tr>
+            <tr>
+        <td><label for="dob">Date of Birth : </label></td>
+        <td><input type="date" id="dob" name="dob"></td>
+      </tr>
+      <tr>
+        <td>Gender : </td>
+        <td>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+          <label><input type="radio" name="gender" value="male"> Male</label>
+          <label><input type="radio" name="gender" value="other"> Other</label>
+        </td>
+      </tr>
+      <tr>
+        <td>Hobbies : </td>
+        <td>
+          <label><input type="checkbox" name="hobbies" value="reading"> Reading</label>
+          <label><input type="checkbox" name="hobbies" value="sports"> Sports</label>
+          <label><input type="checkbox" name="hobbies" value="coding"> Coding</label>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="course">Course : </label></td>
+        <td>
+          <select id="course" name="course">
+            <option value="">-- Select Course --</option>
+            <option value="bca">BCA</option>
+            <option value="bsc">B.Sc. Computer Science</option>
+            <option value="btech">B.Tech</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="address">Address : </label></td>
+        <td><textarea id="address" name="address" rows="4" cols="30"></textarea></td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+        </table>
+    </form>
+</body>
+</html>
