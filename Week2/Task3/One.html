@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML5 Semantic Page</title>
+</head>
+<body>
+
+  <header>
+    <h1>Web Development Journal</h1>
+    <p>Notes on <span class="highlight">HTML5</span> structure and accessibility</p>
+    <nav>
+      <a href="#intro">Introduction</a> |
+      <a href="#media">Media Guide</a> |
+      <a href="#footer">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <article id="intro">
+      <header>
+        <h2>Why Semantic HTML Matters?</h2>
+        <p>Published on <span class="date">December 9, 2026</span></p>
+      </header>
+
+      <section id="media">
+        <h3>Grouping Content with Figure and Figcaption</h3>
+        <p>Semantic tags help search engines and screen readers understand page hierarchy instead of relying only on generic containers.</p>
+
+        <figure>
+          <img src="Img1.jpg" alt="Diagram of HTML5 semantic page sections" width="320">
+          <figcaption>Figure 1: Standard layout using header, nav, main, aside, and footer.</figcaption>
+        </figure>
+      </section>
+
+      <div class="note-box">
+        <p><strong>Tip:</strong> Use <code>&lt;div&gt;</code> for block-level layout wrappers and <code>&lt;span&gt;</code> for styling small inline text snippets.</p>
+      </div>
+    </article>
+
+    <aside>
+      <h3>Quick Reference</h3>
+      <ul>
+        <li><code>&lt;main&gt;</code> holds primary unique content.</li>
+        <li><code>&lt;article&gt;</code> represents self-contained content.</li>
+        <li><code>&lt;aside&gt;</code> holds related sidebars or tips.</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer id="footer">
+    <p>&copy; 2026 Web Development Journal. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
